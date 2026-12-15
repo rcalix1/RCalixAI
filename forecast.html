@@ -281,7 +281,8 @@ var xyValues = [
   {x:2022, y:130},
   {x:2023, y:200},
   {x:2024, y:325},
-  {x:2025, y:345}
+  {x:2025, y:345},
+  {x:2026, y:357}
 ];
 
 new Chart("myChart0", {
@@ -298,7 +299,7 @@ new Chart("myChart0", {
   options: {
     legend: {display: true},
     scales: {
-      xAxes: [{ticks: {min: 2015, max:2026}}],
+      xAxes: [{ticks: {min: 2015, max:2027}}],
       yAxes: [{ticks: {min: 6, max:400}}],
     }
   }
@@ -321,6 +322,7 @@ var xyValues = [
   {x:2024, y:88000},
   {x:2025, y:109000},
   {x:2026, y:95391},
+  {x:2027, y:45500},
 ];
 
 new Chart("myChart1", {
@@ -346,9 +348,13 @@ new Chart("myChart1", {
 
 <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
+	
+
+
 
 <script>
-var xValues = [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025];
+//var xValues = [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025];
+var xValues = [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026];
 
 new Chart("myChart2", {
   type: "line",
@@ -356,12 +362,12 @@ new Chart("myChart2", {
     labels: xValues,
     datasets: [{
       label: "NVidia Revenue",
-      data: [5,5,7,10,11,11,16,27,27,60, 120],
+      data: [5,5,7,10,12,11,17,27,27,61,  131,216],
       borderColor: "red",
       fill: false
     },{
       label: "Global AI investment",
-      data: [29,38,59,86,109,212,337,217,168,0, 0],
+	  data: [25,34,54,80,103,222,361,253,201,253,582,null],
       borderColor: "green",
       fill: false
     },{
